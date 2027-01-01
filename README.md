@@ -25,18 +25,9 @@ Independent buyer guide to padel courts for sale and padel court construction. S
 19. https://padelcourtforsale.com/thanks.html
 20. https://padelcourtforsale.com/404.html
 
-## Image credits
+## Images
 
-All photos are illustrative and do not show customers or projects. Images have been cropped and resized.
-
-1. img/indoor-padel-club.webp — Pexels, Pexels License (https://www.pexels.com/license/). https://www.pexels.com/photo/indoor-padel-tennis-courts-with-blue-surface-38155778/
-2. img/covered-padel-courts.webp — Wikimedia Commons, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en/). https://commons.wikimedia.org/w/index.php?curid=171993032
-3. img/multi-court-padel-venue.webp — Matt Brown, Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). https://commons.wikimedia.org/w/index.php?curid=166382434
-4. img/blue-padel-court.webp — Wikimedia Commons, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en/). https://commons.wikimedia.org/w/index.php?curid=171993075
-5. img/public-padel-court.webp — David Hawgood, Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/). https://commons.wikimedia.org/w/index.php?curid=160709024
-6. img/lit-padel-courts.webp — Thomas Roberts, Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/). https://commons.wikimedia.org/wiki/Special:Redirect/page/189643051
-7. img/padel-court-glass.webp — David Hawgood, Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/). https://commons.wikimedia.org/w/index.php?curid=160709114
-8. img/padel-court-turf.webp — Pexels, Pexels License (https://www.pexels.com/license/). https://www.pexels.com/photo/vibrant-blue-padel-court-with-tennis-ball-40776000/
+Court images are AI-generated illustrations created for this website. They do not show customers or completed projects.
 
 ## Fonts
 
